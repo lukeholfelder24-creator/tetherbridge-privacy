@@ -14,7 +14,7 @@ TetherBridge does not collect any data. It has no accounts, ads, analytics or tr
 
 **Services outside the app.** When a device connects to it, the Android app on the sharing device connects to www.google.com to check that the Internet works. If you agree to download Android platform tools, your PC downloads them from Google. Google receives what is needed to answer these requests, such as your IP address, under its own privacy policy. Links in the app, such as those for license terms and downloads, open in your web browser. Your mobile carrier, network provider and the sites you visit see your traffic as they normally would.
 
-**Sharing the app.** The APK or Windows app is sent only when you choose to share or save it.
+**Sharing the app.** The Windows app is sent only when you choose to share or save it.
 
 **Purchases.** In the Google Play version, the app asks Google Play whether you have bought the one-time unlock, and Google Play takes the payment. The app never sees your card details. It stores the date your free trial began and whether it is unlocked on your device. Google Play shows the developer order records, such as order number, date, amount and country. Google handles what it receives, including any diagnostics its billing library sends, under its own privacy policy.
 
