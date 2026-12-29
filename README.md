@@ -1,0 +1,29 @@
+# TetherBridge Privacy Policy
+
+Effective date: December 28, 2026
+
+TetherBridge does not collect any data. It has no accounts, ads, analytics or tracking, and the app itself sends the developer nothing.
+
+**What stays on your device.** Your settings, hotspot name and password, saved network passwords and device security codes are stored only on your device.
+
+**Your Internet traffic.** The app passes traffic between your own devices so one can use another's connection. It does not record or send a copy of that traffic to the developer. Hide tether usage, which is on by default, changes the browser identification in unencrypted web requests, on your device. You can switch it off.
+
+**Permissions.** Location and nearby-device permissions are used to create and find hotspots. The app does not record or share your location. The VPN permission is used to route this device's traffic through your other device. Battery and notification permissions keep sharing running and show its status.
+
+**Website name lookups.** For a device connected through TetherBridge, the sharing device answers normal DNS lookups using its own DNS service, such as your carrier's or network's. Lookups made over TCP, such as retries of oversized replies, or over encrypted DNS, such as Android's Private DNS, can still go to Google Public DNS (8.8.8.8).
+
+**Services outside the app.** When a device connects to it, the Android app on the sharing device connects to www.google.com to check that the Internet works. If you agree to download Android platform tools, your PC downloads them from Google. Google receives what is needed to answer these requests, such as your IP address, under its own privacy policy. Links in the app, such as those for license terms and downloads, open in your web browser. Your mobile carrier, network provider and the sites you visit see your traffic as they normally would.
+
+**Sharing the app.** The APK or Windows app is sent only when you choose to share or save it.
+
+**Purchases.** In the Google Play version, the app asks Google Play whether you have bought the one-time unlock, and Google Play takes the payment. The app never sees your card details. It stores the date your free trial began and whether it is unlocked on your device. Google Play shows the developer order records, such as order number, date, amount and country. Google handles what it receives, including any diagnostics its billing library sends, under its own privacy policy.
+
+**Trial checks between devices.** In the Google Play version and the Windows app that ships with it, each device makes an ID from a permanent identifier of its own (on Android, the Android ID; on Windows, the computer's hardware ID) and stores when its free trial began. When two of your devices connect, they send each other this ID, their trial dates and, for a paid device, Google's signed purchase record, which includes the order number. Each remembers the other's ID and trial date, and a PC keeps the purchase record it was unlocked with. This passes only between the devices, over the encrypted link; the developer never receives it. If Android's backup is on, the phone's trial record (its trial dates and the IDs of devices it has connected to) is included in your Google account backup. The Windows app's record stays on the PC even after the app is deleted.
+
+**Dropped connections.** If a connection drops, the apps note the time and the error so it can be fixed: the phone tells the next device that connects, and the PC app keeps a log file on the PC. Nothing is sent to the developer.
+
+**Updates.** Each time it opens, the app asks Google Play whether a newer version is available, and Google Play downloads it if you agree. When a PC runs an older version, your phone sends it the Windows program over the encrypted link between them. Nothing is sent to the developer.
+
+**Changes.** Updates to this policy will appear here and in the app.
+
+**Contact.** For privacy questions, email the developer address shown on TetherBridge's Google Play listing.
