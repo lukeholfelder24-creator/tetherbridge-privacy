@@ -1,8 +1,8 @@
 # TetherBridge Privacy Policy
 
-Effective date: December 28, 2026
+Effective date: December 30, 2026
 
-TetherBridge does not collect any data. It has no accounts, ads, analytics or tracking, and the app itself sends the developer nothing.
+TetherBridge collects no data on its own. It has no accounts, ads, analytics or tracking. Logs and user data are not sent to the developer or its servers unless you choose to send them; only what you type is submitted.
 
 **What stays on your device.** Your settings, hotspot name and password, saved network passwords and device security codes are stored only on your device.
 
@@ -16,13 +16,15 @@ TetherBridge does not collect any data. It has no accounts, ads, analytics or tr
 
 **Sharing the app.** The Windows app is sent only when you choose to share or save it.
 
-**Purchases.** In the Google Play version, the app asks Google Play whether you have bought the one-time unlock, and Google Play takes the payment. The app never sees your card details. It stores the date your free trial began and whether it is unlocked on your device. Google Play shows the developer order records, such as order number, date, amount and country. Google handles what it receives, including any diagnostics its billing library sends, under its own privacy policy.
+**Purchases.** In the Google Play version, the app asks Google Play whether you have bought the one-time unlock, and Google Play takes the payment. Optional tips to the developer are also paid through Google Play. The app never sees your card details. It stores the date your free trial began and whether it is unlocked on your device. Google Play shows the developer order records, such as order number, date, amount and country. Google handles what it receives, including any diagnostics its billing library sends, under its own privacy policy.
 
 **Trial checks between devices.** In the Google Play version and the Windows app that ships with it, each device makes an ID from a permanent identifier of its own (on Android, the Android ID; on Windows, the computer's hardware ID) and stores when its free trial began. When two of your devices connect, they send each other this ID, their trial dates and, for a paid device, Google's signed purchase record, which includes the order number. Each remembers the other's ID and trial date, and a PC keeps the purchase record it was unlocked with. This passes only between the devices, over the encrypted link; the developer never receives it. If Android's backup is on, the phone's trial record (its trial dates and the IDs of devices it has connected to) is included in your Google account backup. The Windows app's record stays on the PC even after the app is deleted.
 
 **Dropped connections.** If a connection drops, the apps note the time and the error so it can be fixed: the phone tells the next device that connects, and the PC app keeps a log file on the PC. Nothing is sent to the developer.
 
 **Updates.** Each time it opens, the app asks Google Play whether a newer version is available, and Google Play downloads it if you agree. When a PC runs an older version, your phone sends it the Windows program over the encrypted link between them. Nothing is sent to the developer.
+
+**Bug reports, feedback and feature requests.** Nothing is sent unless you press Send. What is submitted is the text you type and a label saying whether it is a bug report, feedback or a feature request. The app attaches no logs, device details, name or email address. It reaches the developer through Google Forms, which records when it arrived; Google receives what is needed to accept it, such as your IP address, under its own privacy policy. Do not type personal information unless you want the developer to have it.
 
 **Changes.** Updates to this policy will appear here and in the app.
 
